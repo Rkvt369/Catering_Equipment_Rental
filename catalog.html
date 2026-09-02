@@ -288,7 +288,7 @@ function toggleMobileNav() {
 
 <main class="pt-[70px]">
 <!-- Minimal Dark Hero -->
-<section class="bg-surface dark:bg-primary text-on-surface dark:text-white py-stack-lg px-section-padding-horizontal">
+<section class="bg-surface dark:bg-primary text-on-surface dark:text-white py-stack-lg px-section-padding-horizontal border-b border-outline-variant/10">
 <div class="max-w-container-max-width mx-auto">
 <div class="flex items-center gap-2 font-label-bold text-label-bold text-outline mb-stack-sm">
 <a class="hover:text-on-surface dark:text-white transition-colors" href="home.html">Home</a>
@@ -298,19 +298,20 @@ function toggleMobileNav() {
 <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface dark:text-white">Equipment Catalog</h1>
 </div>
 </section>
+
 <!-- Sticky Filter & Search Bar -->
-<section class="sticky top-[70px] z-40 bg-surface border-b border-silver shadow-sm dark:bg-tertiary dark:border-outline-variant/20">
-<div class="max-w-container-max-width mx-auto px-section-padding-horizontal py-stack-sm">
-<div class="flex flex-col md:flex-row gap-stack-md justify-between items-center mb-stack-md">
+<section class="sticky top-[70px] z-40 bg-surface border-b border-silver shadow-sm dark:bg-tertiary dark:border-outline-variant/20 py-4">
+<div class="max-w-container-max-width mx-auto px-section-padding-horizontal flex flex-col gap-4">
+<div class="flex flex-col md:flex-row gap-4 justify-between items-center w-full">
 <!-- Search Input -->
-<div class="relative w-full md:w-96">
-<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline">search</span>
-<input class="w-full bg-white dark:bg-tertiary border border-silver dark:border-outline/50 rounded-DEFAULT pl-10 pr-4 py-2 font-body-sm text-body-sm text-on-surface dark:text-on-tertiary focus:border-accent-steel dark:focus:border-primary-fixed focus:ring-1 focus:ring-accent-steel outline-none transition-colors" placeholder="Search equipment..." type="text"/>
+<div class="relative w-full md:max-w-md flex-1">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-xl pointer-events-none">search</span>
+<input class="w-full bg-white dark:bg-tertiary-container border border-silver dark:border-outline/50 rounded-lg pl-11 pr-4 py-2.5 font-body-sm text-body-sm text-on-surface dark:text-on-tertiary focus:border-secondary dark:focus:border-primary-fixed focus:ring-1 focus:ring-secondary outline-none transition-all shadow-sm" placeholder="Search equipment..." type="text"/>
 </div>
 <!-- Sort Dropdown -->
-<div class="flex items-center gap-2 w-full md:w-auto">
+<div class="flex items-center gap-3 w-full md:w-auto shrink-0 justify-end">
 <span class="font-label-bold text-label-bold text-on-surface-variant dark:text-on-tertiary-container whitespace-nowrap">Sort by:</span>
-<select class="w-full md:w-auto bg-white dark:bg-tertiary border border-silver dark:border-outline/50 rounded-DEFAULT px-4 py-2 font-body-sm text-body-sm text-on-surface dark:text-on-tertiary focus:border-accent-steel dark:focus:border-primary-fixed outline-none">
+<select class="w-full md:w-auto bg-white dark:bg-tertiary-container border border-silver dark:border-outline/50 rounded-lg px-4 py-2.5 font-body-sm text-body-sm text-on-surface dark:text-on-tertiary focus:border-secondary dark:focus:border-primary-fixed outline-none shadow-sm cursor-pointer">
 <option>Most Popular</option>
 <option>Price Low-High</option>
 <option>Price High-Low</option>
@@ -318,14 +319,15 @@ function toggleMobileNav() {
 </div>
 </div>
 <!-- Category Filters -->
-<div class="flex gap-2 overflow-x-auto no-scrollbar pb-2">
-<button class="px-4 py-2 bg-secondary text-white font-label-bold text-label-bold rounded-DEFAULT whitespace-nowrap shadow-sm">All</button>
-<button class="px-4 py-2 bg-white dark:bg-tertiary-container text-on-surface-variant dark:text-gray-300 border border-silver dark:border-outline/50 hover:bg-secondary-container hover:text-on-secondary-container hover:border-secondary-container dark:hover:bg-secondary dark:hover:text-white dark:hover:border-secondary font-label-bold text-label-bold rounded-DEFAULT whitespace-nowrap transition-all">Chafing Dishes</button>
-<button class="px-4 py-2 bg-white dark:bg-tertiary-container text-on-surface-variant dark:text-gray-300 border border-silver dark:border-outline/50 hover:bg-secondary-container hover:text-on-secondary-container hover:border-secondary-container dark:hover:bg-secondary dark:hover:text-white dark:hover:border-secondary font-label-bold text-label-bold rounded-DEFAULT whitespace-nowrap transition-all">Buffet Counters</button>
-<button class="px-4 py-2 bg-white dark:bg-tertiary-container text-on-surface-variant dark:text-gray-300 border border-silver dark:border-outline/50 hover:bg-secondary-container hover:text-on-secondary-container hover:border-secondary-container dark:hover:bg-secondary dark:hover:text-white dark:hover:border-secondary font-label-bold text-label-bold rounded-DEFAULT whitespace-nowrap transition-all">Gas Stoves</button>
-<button class="px-4 py-2 bg-white dark:bg-tertiary-container text-on-surface-variant dark:text-gray-300 border border-silver dark:border-outline/50 hover:bg-secondary-container hover:text-on-secondary-container hover:border-secondary-container dark:hover:bg-secondary dark:hover:text-white dark:hover:border-secondary font-label-bold text-label-bold rounded-DEFAULT whitespace-nowrap transition-all">Utensils</button>
-<button class="px-4 py-2 bg-white dark:bg-tertiary-container text-on-surface-variant dark:text-gray-300 border border-silver dark:border-outline/50 hover:bg-secondary-container hover:text-on-secondary-container hover:border-secondary-container dark:hover:bg-secondary dark:hover:text-white dark:hover:border-secondary font-label-bold text-label-bold rounded-DEFAULT whitespace-nowrap transition-all">Crockery</button>
-<button class="px-4 py-2 bg-white dark:bg-tertiary-container text-on-surface-variant dark:text-gray-300 border border-silver dark:border-outline/50 hover:bg-secondary-container hover:text-on-secondary-container hover:border-secondary-container dark:hover:bg-secondary dark:hover:text-white dark:hover:border-secondary font-label-bold text-label-bold rounded-DEFAULT whitespace-nowrap transition-all">Display Stands</button>
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar pt-1 pb-1 w-full">
+<button class="px-4 py-2 bg-secondary text-white font-label-bold text-label-bold rounded-lg whitespace-nowrap shadow-sm border border-secondary transition-all cursor-pointer">All</button>
+<button class="px-4 py-2 bg-white dark:bg-tertiary-container text-on-surface-variant dark:text-gray-300 border border-silver dark:border-outline/50 hover:bg-secondary-container hover:text-on-secondary-container hover:border-secondary-container dark:hover:bg-secondary dark:hover:text-white dark:hover:border-secondary font-label-bold text-label-bold rounded-lg whitespace-nowrap transition-all cursor-pointer">Chef Kits</button>
+<button class="px-4 py-2 bg-white dark:bg-tertiary-container text-on-surface-variant dark:text-gray-300 border border-silver dark:border-outline/50 hover:bg-secondary-container hover:text-on-secondary-container hover:border-secondary-container dark:hover:bg-secondary dark:hover:text-white dark:hover:border-secondary font-label-bold text-label-bold rounded-lg whitespace-nowrap transition-all cursor-pointer">Chafing Dishes</button>
+<button class="px-4 py-2 bg-white dark:bg-tertiary-container text-on-surface-variant dark:text-gray-300 border border-silver dark:border-outline/50 hover:bg-secondary-container hover:text-on-secondary-container hover:border-secondary-container dark:hover:bg-secondary dark:hover:text-white dark:hover:border-secondary font-label-bold text-label-bold rounded-lg whitespace-nowrap transition-all cursor-pointer">Buffet Counters</button>
+<button class="px-4 py-2 bg-white dark:bg-tertiary-container text-on-surface-variant dark:text-gray-300 border border-silver dark:border-outline/50 hover:bg-secondary-container hover:text-on-secondary-container hover:border-secondary-container dark:hover:bg-secondary dark:hover:text-white dark:hover:border-secondary font-label-bold text-label-bold rounded-lg whitespace-nowrap transition-all cursor-pointer">Gas Stoves</button>
+<button class="px-4 py-2 bg-white dark:bg-tertiary-container text-on-surface-variant dark:text-gray-300 border border-silver dark:border-outline/50 hover:bg-secondary-container hover:text-on-secondary-container hover:border-secondary-container dark:hover:bg-secondary dark:hover:text-white dark:hover:border-secondary font-label-bold text-label-bold rounded-lg whitespace-nowrap transition-all cursor-pointer">Utensils</button>
+<button class="px-4 py-2 bg-white dark:bg-tertiary-container text-on-surface-variant dark:text-gray-300 border border-silver dark:border-outline/50 hover:bg-secondary-container hover:text-on-secondary-container hover:border-secondary-container dark:hover:bg-secondary dark:hover:text-white dark:hover:border-secondary font-label-bold text-label-bold rounded-lg whitespace-nowrap transition-all cursor-pointer">Crockery</button>
+<button class="px-4 py-2 bg-white dark:bg-tertiary-container text-on-surface-variant dark:text-gray-300 border border-silver dark:border-outline/50 hover:bg-secondary-container hover:text-on-secondary-container hover:border-secondary-container dark:hover:bg-secondary dark:hover:text-white dark:hover:border-secondary font-label-bold text-label-bold rounded-lg whitespace-nowrap transition-all cursor-pointer">Display Stands</button>
 </div>
 </div>
 </section>
